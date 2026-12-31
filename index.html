@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101020">
+<title>无妄塔罗 · 星夜选牌</title>
+<link rel="icon" href="back.svg">
+<link rel="preload" as="font" type="font/woff2" href="serif.woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body class="selecting">
+<header>
+<div class="brand"><svg viewBox="0 0 52 52" width="46" fill="none" stroke="currentColor"><path d="M22 4a22 22 0 1 0 26 30A21 21 0 0 1 22 4" fill="currentColor" stroke="none"/><path d="M33 5Q34 18 45 19Q34 20 33 33Q32 20 21 19Q32 18 33 5" fill="currentColor"/><circle cx="45" cy="9" r="1.3"/><path d="M13 11a23 23 0 0 0 24 35"/></svg><div>无妄塔罗<small>WUWANG TAROT</small></div></div>
+<nav><button id="records"><i data-icon="time"></i>记录</button><button id="library"><i data-icon="book"></i>牌库</button><span></span><button id="settings" aria-label="设置" title="设置"><i data-icon="settings"></i></button></nav>
+</header>
+<main>
+<section id="picking">
+<div class="intro">
+<div class="kicker" lang="en">Follow your intuition</div>
+<h1>凭直觉选牌</h1>
+<button id="question" aria-label="填写问题"><span></span><i data-icon="pen"></i></button>
+</div>
+<div id="stage"><div id="fan" role="group" aria-label="滑动浏览牌堆"></div>
+<button id="prev" class="arrow" aria-label="上一张"><i data-icon="left"></i></button>
+<button id="next" class="arrow" aria-label="下一张"><i data-icon="left"></i></button>
+</div>
+<div class="foot">
+<div class="feedback"><div id="hint" aria-live="polite"></div><button id="enableMotion" hidden>开启动画</button></div>
+<div id="tray"></div>
+<div class="controls">
+<button id="spread"><i data-icon="cards"></i><span>三张牌</span><i data-icon="down"></i></button>
+<button class="primary" id="draw"></button>
+<button id="shuffle"><i data-icon="shuffle"></i>重新洗牌</button>
+</div></div>
+</section>
+<section id="reading" hidden></section>
+</main>
+<dialog id="panel" aria-labelledby="dialog-title"><div class="bar"><h2 id="dialog-title"></h2><button id="close" aria-label="关闭"><i data-icon="close"></i></button></div><div id="content"></div></dialog>
+<div role="status" id="toast"></div>
+<script src="data.js"></script><script src="app.js?v=6"></script>
+</body></html>

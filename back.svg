@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 626" width="360" height="626">
+<defs>
+ <linearGradient id="silk" x2=".78" y2="1"><stop stop-color="#46416b"/><stop offset=".55" stop-color="#2b284b"/><stop offset="1" stop-color="#201e3e"/></linearGradient>
+ <linearGradient id="gold" x2=".65" y2="1"><stop stop-color="#efdbb4"/><stop offset=".43" stop-color="#e2c491"/><stop offset=".7" stop-color="#fff0c4"/><stop offset="1" stop-color="#ccad7f"/></linearGradient>
+ <path id="star" d="M0 -18Q1 -1 13 0Q1 1 0 18Q-1 1 -13 0Q-1 -1 0 -18" fill="url(#gold)"/>
+</defs>
+<rect x="2" y="2" width="356" height="622" rx="18" fill="url(#silk)" stroke="url(#gold)" stroke-width="3"/>
+<rect x="15" y="15" width="330" height="596" rx="10" stroke="#e8d2a7" opacity=".71" stroke-width="1.6" fill="none"/>
+<g fill="none" stroke="url(#gold)" stroke-width="1.8">
+ <circle cx="180" cy="313" r="99" opacity=".82"/>
+ <ellipse cx="180" cy="313" rx="130" ry="40" transform="rotate(-33 180 313)" opacity=".78"/>
+ <path d="M180 99V177M180 449V527" opacity=".65"/>
+</g>
+<g fill="url(#gold)">
+ <path d="M187 254a60 60 0 1 0 51 74A52 52 0 0 1 187 254"/>
+ <circle cx="180" cy="214" r="5"/><circle cx="180" cy="412" r="5"/>
+ <circle cx="245" cy="226" r="3"/><circle cx="115" cy="400" r="3"/>
+</g>
+<use href="#star" transform="translate(210 292) scale(1.32)"/>
+<use href="#star" transform="translate(235 269) scale(.4)"/>
+<use href="#star" transform="translate(180 69) scale(.76)"/>
+<use href="#star" transform="translate(180 557) scale(.76)"/>
+<g fill="#fce5bf"><circle cx="41" cy="41" r="4"/><circle cx="319" cy="41" r="4"/><circle cx="41" cy="585" r="4"/><circle cx="319" cy="585" r="4"/></g>
+</svg>
